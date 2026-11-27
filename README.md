@@ -15,3 +15,6 @@ This is a webapp for an online journal where people can keep notes on what [Habi
 
 - Logs goals using a MongoDB cluster
 - Uses NPM, particularly EJS (embedded JavaScript), to render the create entry, edit entry, and index pages
+
+## Demo video
+[Watch a tutorial video here](https://drive.google.com/file/d/1AEsy501bH7Ni2avVd5wiX5MP9fTNUq4b/view?usp=sharing).
