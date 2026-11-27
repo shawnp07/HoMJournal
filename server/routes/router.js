@@ -66,7 +66,6 @@ route.get("/createEntry", (req, res) => {
 route.post("/createEntry", async (req, res) => {
     const entry = new Entry({
         date: req.body.date,
-        email: req.session.email,
         habit: req.body.habit,
         content: req.body.content,
     });
@@ -105,7 +104,6 @@ route.post("/editEntry/:id", async (req, res) => {
         
         await Entry.deleteOne({
             date: entry.date,
-            email: entry.email,
             habit: entry.habit,
             content: entry.content,
         });
@@ -114,13 +112,11 @@ route.post("/editEntry/:id", async (req, res) => {
     {
         await Entry.updateOne({
             date: entry.date,
-            email: entry.email,
             habit: entry.habit,
             content: entry.content,
         },
         {
             date: entry.date,
-            email: entry.email,
             habit: entry.habit,
             content: req.body.content,
         });
@@ -136,7 +132,7 @@ route.post("/editEntry/:id", async (req, res) => {
 });
 
 // Delegate all authentication to the auth.js router
-route.use("/auth", require("./auth"));
+//route.use("/auth", require("./auth"));
 
 
 

@@ -49,21 +49,14 @@ app.use("/js", express.static("assets/js"));
 // app.use takes a function (next) that is added to the request chain
 // When we call next(), it goes to the next function in the chain
 app.use(async (req, res, next) => {
-    // If the student is logged in, fetch the student object from the database
-    if (req.session.email === undefined && !req.path.startsWith("/auth")) {
-        res.redirect("/auth");
-        return;
-    }
-
     next();
-        
 });
 
 // To keep the server file manageable, we will move routes to a separate file
 // The router object is middleware
 app.use("/", require("./server/routes/router"))
 
-// Start the server on port 8080
-server.listen(8080, () => {
-    console.log("The server is listening on localhost:8080");
+// Start the server on port 3000
+server.listen(3000, () => {
+    console.log("The server is listening on localhost:3000");
 });

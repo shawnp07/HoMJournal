@@ -6,7 +6,7 @@
 
 // eslint-disable-next-line no-unused-vars
 async function handleCredentialResponse(res) {
-  await fetch("/auth", {
+  /*await fetch("/auth", {
     // send the googleUser's id_token which has all the data we want to the server with a POST request
     method: "POST",
     body: JSON.stringify({
@@ -17,6 +17,6 @@ async function handleCredentialResponse(res) {
     },
   });
 
-  // redirect to the index page
+  // redirect to the index page*/
   window.location = "/";
 }
