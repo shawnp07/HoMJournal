@@ -1,6 +1,6 @@
 # Habits of Mind Journal App
 
-This is a webapp for an online journal where people can keep notes on what [Habits of Mind](https://web.archive.org/web/https://habitsofmindinstitute.org/habits) they want to focus on.
+This is a webapp for an online journal where people can keep notes on what [Habits of Mind](https://habitsofmindinstitute.org/habits) they want to focus on.
 
 ## Features
 
